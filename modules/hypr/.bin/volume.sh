@@ -21,6 +21,9 @@ case "$mode" in
 "mute")
     wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle
     ;;
+[0-9] | [1-9][0-9] | 100)
+    wpctl set-volume @DEFAULT_AUDIO_SINK@ "$mode%"
+    ;;
 *)
     dunstify -u critical -a user "volume.sh" "[$mode] is not supported as mode."
     exit 1
