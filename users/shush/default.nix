@@ -75,6 +75,7 @@ in
       "audio"
       "keyd"
       "dialout"
+      "ydotool"
     ];
     packages = [
       pkgs.brightnessctl

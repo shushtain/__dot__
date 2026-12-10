@@ -14,7 +14,7 @@ alias systui='systemctl-tui'
 alias ff='fastfetch'
 
 alias nxo='nix-store --optimize'
-nxr() { sudo nixos-rebuild switch --install-bootloader --flake "${1:-$XDG_CLOUD_DIR/__dot__/}" "${@:2}"; }
+nxr() { sudo nixos-rebuild switch --flake "${1:-$XDG_CLOUD_DIR/__dot__/}" "${@:2}"; }
 nxu() { sudo nix flake update --flake "${1:-$XDG_CLOUD_DIR/__dot__/}" "${@:2}"; }
 nxur() { echo -e "= OS UPDATE =\n" && nxu "" && nxr "$@"; }
 

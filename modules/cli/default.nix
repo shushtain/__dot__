@@ -22,6 +22,7 @@ in
       pkgs.fd
       pkgs.jq
       pkgs.just
+      pkgs.keyd
       pkgs.repgrep
       pkgs.ripgrep
       pkgs.ripgrep-all
@@ -31,13 +32,17 @@ in
       pkgs.yq
     ];
 
-    programs.bat = {
-      enable = true;
-      extraPackages = with pkgs.bat-extras; [
-        batman
-        batgrep
-        batdiff
-      ];
+    programs = {
+      bat = {
+        enable = true;
+        extraPackages = with pkgs.bat-extras; [
+          batman
+          batgrep
+          batdiff
+        ];
+      };
+      ydotool.enable = true;
     };
   };
+
 }
