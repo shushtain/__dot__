@@ -148,7 +148,7 @@ venv() {
 purge() {
     trash-put -f "$HOME/box/__dot__/modules/aichat/.config/aichat/messages.md"
     trash-put -f "$HOME/box/__dot__/modules/aichat/.config/aichat/sessions/"
-    sudo trash-empty
+    trash-empty
 }
 
 trash() {
