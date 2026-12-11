@@ -15,8 +15,11 @@ in
 
   config = lib.mkIf mod.enable {
     users.users.${currentUser}.packages = [
-      pkgs.mpv
-      pkgs.mpvScripts.mpris
+      (pkgs.mpv.override {
+        scripts = with pkgs.mpvScripts; [
+          mpris
+        ];
+      })
       pkgs.yt-dlp
     ];
   };
