@@ -67,6 +67,7 @@ vim.o.hlsearch = true
 vim.o.inccommand = "split"
 
 vim.o.completeopt = "fuzzy,menuone,noinsert,popup"
+-- vim.o.autocomplete = true
 
 vim.diagnostic.config({
   severity_sort = true,

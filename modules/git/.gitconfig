@@ -71,10 +71,11 @@
 # GitHub
 
 [credential "https://github.com"]
-    helper = !/usr/bin/gh auth git-credential
+	helper = !gh auth git-credential
 
 [credential "https://gist.github.com"]
-    helper = !/usr/bin/gh auth git-credential
+	helper = 
+	helper = !/nix/store/rrw9ca6h6d5kd22k97cjs62pa8d4nhfv-gh-2.106.1/bin/.gh-wrapped auth git-credential
 
 # aliases
 

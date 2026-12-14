@@ -33,6 +33,7 @@ vim.keymap.set("n", "-", function()
 end)
 
 vim.keymap.set("n", "<Leader>-", "<Cmd>messages<CR>")
+vim.keymap.set("n", "<Leader>gq", "<Cmd>restart<CR>")
 
 vim.keymap.set({ "n", "x" }, "j", "gj", { desc = "Visual Down" })
 vim.keymap.set({ "n", "x" }, "k", "gk", { desc = "Visual Up" })

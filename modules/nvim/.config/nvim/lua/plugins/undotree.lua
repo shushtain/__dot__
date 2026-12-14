@@ -1,6 +1,6 @@
 return {
   "jiaoshijie/undotree",
-  -- enabled = false,
+  enabled = false,
   config = function()
     require("undotree").setup({
       float_diff = true,
